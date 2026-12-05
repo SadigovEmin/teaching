@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLab Academy — CSS Praktika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HİSSƏ 1: Naviqasiya və Hero Banner -->
+    <header>
+        <h1>CodeLab Academy</h1>
+        <nav>
+            <a href="#hero">Ana Səhifə</a> |
+            <a href="#courses">Kurslar</a> |
+            <a href="#schedule">Cədvəl</a> |
+            <a href="#register">Qeydiyyat</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Gələcəyin Texnologiyalarını Bu Gün Öyrən!</h2>
+            <p>
+                Real layihələr üzərində işləyərək sıfırdan peşəkar proqramçı kimi yetişin.
+                HTML5 və CSS3 ilə müasir veb dünyasına ilk addımınızı atın.
+            </p>
+            <a href="#register">İndi Başla</a>
+        </section>
+
+        <hr>
+
+        <!-- HİSSƏ 2: İnteraktiv Kurs Kartları -->
+        <section id="courses">
+            <h2>Populyar Kurslar</h2>
+
+            <article class="course-card">
+                <h3>Front-End Development <span class="badge">Yeni Qrup</span></h3>
+                <p>Müasir və dinamik istifadəçi interfeyslərinin hazırlanması üzrə tam praktiki proqram.</p>
+                <ul>
+                    <li>HTML5 Semantik Struktur</li>
+                    <li>CSS3 Dizayn və Responsivlik</li>
+                    <li>JavaScript və React Əsasları</li>
+                </ul>
+            </article>
+
+            <article class="course-card">
+                <h3>Python Backend <span class="badge">20% Endirim</span></h3>
+                <p>Server tərəfli tətbiqlər, API-lar və verilənlər bazası arxitekturasının qurulması.</p>
+                <ul>
+                    <li>Python Proqramlaşdırma</li>
+                    <li>PostgreSQL Verilənlər Bazası</li>
+                    <li>REST API Hazırlanması</li>
+                </ul>
+            </article>
+
+            <article class="course-card">
+                <h3>UI/UX Dizayn <span class="badge">Populyar</span></h3>
+                <p>İstifadəçi təcrübəsinə əsaslanan estetik və funksional veb dizaynların yaradılması.</p>
+                <ul>
+                    <li>Rəng Nəzəriyyəsi və Tipoqrafiya</li>
+                    <li>Figma ilə Prototipləmə</li>
+                    <li>Real Portfolio Layihələri</li>
+                </ul>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- HİSSƏ 3: Zebra-Zolaqlı Dərs Cədvəli -->
+        <section id="schedule">
+            <h2>Həftəlik Dərs Qrafiki</h2>
+            <table border="1">
+                <caption>2026 Payız Semestri — Seminar Saatları</caption>
+                <thead>
+                    <tr>
+                        <th>Həftənin Günü</th>
+                        <th>Dərs Mövzusu</th>
+                        <th>Müəllim</th>
+                        <th>Saat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bazar ertəsi</td>
+                        <td>HTML5 Formalar və Cədvəllər</td>
+                        <td>Emin Sadigov</td>
+                        <td>10:00 - 12:00</td>
+                    </tr>
+                    <tr>
+                        <td>Çərşənbə axşamı</td>
+                        <td>CSS Selektorlar və Rənglər</td>
+                        <td>Emin Sadigov</td>
+                        <td>14:00 - 16:00</td>
+                    </tr>
+                    <tr>
+                        <td>Çərşənbə</td>
+                        <td>Praktiki Seminar: Portfolio</td>
+                        <td>Emin Sadigov</td>
+                        <td>10:00 - 12:00</td>
+                    </tr>
+                    <tr>
+                        <td>Cümə axşamı</td>
+                        <td>Verilənlər Bazası Əsasları</td>
+                        <td>Emin Sadigov</td>
+                        <td>16:00 - 18:00</td>
+                    </tr>
+                    <tr>
+                        <td>Cümə</td>
+                        <td>Komanda İşi və Kod Təhlili</td>
+                        <td>Emin Sadigov</td>
+                        <td>12:00 - 14:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- HİSSƏ 4: Ağıllı Qeydiyyat Formu -->
+        <section id="register">
+            <h2>Tələbə Qeydiyyat Formu</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Şəxsi və Kurs Məlumatları</legend>
+
+                    <p>
+                        <label for="fullname">Ad və Soyad:</label><br>
+                        <input type="text" id="fullname" name="fullname" placeholder="Məs: Emin Sadigov" required>
+                    </p>
+
+                    <p>
+                        <label for="email">E-poçt ünvanı:</label><br>
+                        <input type="email" id="email" name="email" placeholder="emin@example.com" required>
+                    </p>
+
+                    <p>
+                        <label for="course-select">Kurs seçin:</label><br>
+                        <select id="course-select" name="course">
+                            <option value="frontend">Front-End Development</option>
+                            <option value="backend">Python Backend</option>
+                            <option value="uiux">UI/UX Dizayn</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="promo">Aktiv Promo Kod (Avtomatik):</label><br>
+                        <input type="text" id="promo" name="promo" value="BGU2026" readonly>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">Tədris qaydaları ilə razıyam</label>
+                    </p>
+
+                    <button type="submit">Qeydiyyatdan Keç</button>
+                    <button type="button" disabled>VIP Paket (Tezliklə)</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 CodeLab Academy — Bütün hüquqlar qorunur.</p>
+    </footer>
+
+</body>
+</html>

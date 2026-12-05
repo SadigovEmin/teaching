@@ -1,0 +1,133 @@
+/* Universal Selektor — Ümumi Səhifə Fonu və Mətn Rəngi */
+* {
+    background-color: #F8FAFC;
+    color: #0F172A;
+}
+
+/* HİSSƏ 1: Header və Hero Banner */
+header,
+header h1,
+header nav,
+#hero,
+#hero h2,
+#hero p {
+    background-color: #1E293B;
+    color: #F1F5F9;
+}
+
+/* Descendant Selektor və :hover */
+nav a {
+    background-color: #1E293B;
+    color: #93C5FD;
+}
+
+nav a:hover {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+}
+
+#hero a {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+}
+
+#hero a:hover {
+    background-color: #3730A3;
+    color: #FFFFFF;
+}
+
+/* HİSSƏ 2: Group, Class və Child Selektorlar */
+h2,
+h3 {
+    color: #312E81;
+}
+
+.course-card,
+.course-card h3,
+.course-card ul,
+.course-card li {
+    background-color: #FFFFFF;
+}
+
+/* Child Selektor (>) */
+.course-card > p {
+    background-color: #FFFFFF;
+    color: #475569;
+}
+
+/* Kart Hover Effekti */
+.course-card:hover,
+.course-card:hover h3,
+.course-card:hover > p,
+.course-card:hover ul,
+.course-card:hover li {
+    background-color: #EEF2FF;
+}
+
+/* RGBA Badge */
+.badge {
+    background-color: rgba(79, 70, 229, 0.15);
+    color: #4F46E5;
+}
+
+/* HİSSƏ 3: Zebra-Zolaqlı Cədvəl (:nth-child, :first-child, :hover) */
+thead th {
+    background-color: #312E81;
+    color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #EEF2FF;
+}
+
+tbody tr:hover td {
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+}
+
+td:first-child {
+    color: #4F46E5;
+}
+
+/* HİSSƏ 4: Attribute Selektorları, :focus və :disabled */
+input[type="text"],
+input[type="email"],
+select,
+option {
+    background-color: #FFFFFF;
+    color: #0F172A;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus {
+    background-color: #FEF9C3;
+    color: #0F172A;
+}
+
+input[readonly] {
+    background-color: #E2E8F0;
+    color: #64748B;
+}
+
+button[type="submit"] {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+}
+
+button[type="submit"]:hover {
+    background-color: #3730A3;
+    color: #FFFFFF;
+}
+
+button:disabled {
+    background-color: #CBD5E1;
+    color: #94A3B8;
+}
+
+/* Footer */
+footer,
+footer p {
+    background-color: #1E293B;
+    color: #F1F5F9;
+}
