@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSMOS & CODE — Rəqəmsal Elm Jurnalı</title>
+    <!-- Google Fonts İnteqrasiyası -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="header-container">
+            <h1 class="brand-title">COSMOS &amp; CODE</h1>
+            <p class="brand-subtitle">Kainatın Sirləri və Gələcəyin Texnologiyaları</p>
+            <nav class="main-nav">
+                <a href="#article">Məqalə</a>
+                <a href="#plans">Abunəlik</a>
+                <a href="#subscribe">Qoşul</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-wrapper">
+
+        <article id="article" class="featured-article">
+            <span class="category-tag">KOSMİK TEXNOLOGİYALAR • 2026</span>
+            <h2>Marsda İlk Süni İntellekt Stansiyası Necə Qurulur?</h2>
+            <p class="article-meta">Müəllif: <strong>Dr. Murad Əliyev</strong> | Oxuma müddəti: 4 dəqiqə</p>
+
+            <p class="drop-cap">
+                İnsanlığın Qırmızı Planeti fəth etmə arzusu artıq elmi-fantastika səhifələrindən çıxaraq real mühəndislik layihələrinə çevrilib. Mars səthindəki ekstremal temperatur dəyişiklikləri və radiasiya şəraiti səbəbindən ilk bazaların tikintisi insanlardan əvvəl avtonom sistemlərə həvalə olunur.
+            </p>
+
+            <blockquote>
+                "Marsda sağ qalmağın açarı təkcə güclü raketlər deyil, həm də öz-özünü təmir edə bilən ağıllı alqoritmlərdir."
+            </blockquote>
+
+            <h3>Əsas Mühəndislik Mərhələləri</h3>
+            <ul class="tech-list">
+                <li><strong>3D Çap Texnologiyası:</strong> Mars qruntundan (reqolit) istifadə edərək radiasiyaya davamlı günbəzlərin inşası.</li>
+                <li><strong>Kvant Rabitə Şəbəkəsi:</strong> Yer ilə Mars arasında məlumat gecikməsini minimuma endirən lazer ötürücülər.</li>
+                <li><strong>Avtonom Enerji Modulları:</strong> Toz fırtınalarına davamlı yeni nəsil nüvə və günəş batareyaları.</li>
+            </ul>
+        </article>
+
+        <section id="plans" class="plans-section">
+            <h2 class="section-heading">Jurnal Abunəlik Paketləri</h2>
+            <p class="section-desc">Elmi kəşflərdən ilk xəbərdar olmaq üçün sizə uyğun oxucu paketini seçin.</p>
+
+            <div class="plan-card">
+                <h3>Başlanğıc Oxucu</h3>
+                <p class="price">0 AZN <span>/ aylıq</span></p>
+                <ul>
+                    <li>Həftəlik 2 açıq məqalə</li>
+                    <li>Ümumi xəbər bülleteni</li>
+                    <li>İcma müzakirələrinə giriş</li>
+                </ul>
+                <a href="#subscribe" class="btn-outline">Pulsuz Başla</a>
+            </div>
+
+            <div class="plan-card featured-plan">
+                <h3>Pro Tədqiqatçı</h3>
+                <p class="price">12 AZN <span>/ aylıq</span></p>
+                <ul>
+                    <li>Bütün dərin analitik məqalələr</li>
+                    <li>Aylıq PDF jurnal buraxılışı</li>
+                    <li>Ekspertlərlə canlı sual-cavab</li>
+                </ul>
+                <a href="#subscribe" class="btn-solid">Pro Paketə Keç</a>
+            </div>
+
+            <div class="plan-card">
+                <h3>VIP Kosmonavt</h3>
+                <p class="price">29 AZN <span>/ aylıq</span></p>
+                <ul>
+                    <li>Bütün Pro üstünlükləri</li>
+                    <li>Özəl elmi seminarlara dəvət</li>
+                    <li>Adınızın jurnalda dərc olunması</li>
+                </ul>
+                <a href="#subscribe" class="btn-outline">VIP Seç</a>
+            </div>
+        </section>
+
+        <section id="subscribe" class="form-section">
+            <h2 class="section-heading">Elmi Bülletenə Abunə Olun</h2>
+            <form class="subscribe-form" action="#" method="post">
+                <label for="fullname">Ad və Soyadınız</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Məs: Emin Sadigov" required>
+
+                <label for="email">E-poçt Ünvanınız</label>
+                <input type="email" id="email" name="email" placeholder="emin@cosmos.az" required>
+
+                <label for="interest">Əsas Maraq Sahəniz</label>
+                <input type="text" id="interest" name="interest" value="Kosmos və Süni İntellekt" readonly>
+
+                <button type="submit">Abunəliyi Təsdiqlə</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="main-footer">
+        <p>© 2026 COSMOS &amp; CODE Jurnalı. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+</body>
+</html>

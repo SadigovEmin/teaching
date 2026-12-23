@@ -1,0 +1,332 @@
+/* =========================================================
+   1. ÜMUMİ SƏHİFƏ VƏ RƏNG SİSTEMİ (HEX, RGB, HSL, HSLA)
+   ========================================================= */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F1F5F9;
+    color: #1E293B;
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Pseudo-element: Mətn seçildikdə rəng dəyişimi */
+::selection {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+}
+
+/* =========================================================
+   2. HEADER VƏ NAVİQASİYA
+   ========================================================= */
+#main-header {
+    background-color: #0B1120;
+    color: #F8FAFC;
+    text-align: center;
+    padding-top: 45px;
+    padding-bottom: 35px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-bottom: 4px solid #6366F1;
+}
+
+.header-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.brand-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-shadow: 0px 0px 18px rgba(99, 102, 241, 0.85);
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.brand-subtitle {
+    color: hsl(215, 20%, 75%);
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+/* Descendant Selektor və Pseudo-class (:hover) */
+.main-nav a {
+    color: #CBD5E1;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 8px 16px;
+    margin: 0 6px;
+    border: 1px solid hsla(239, 84%, 67%, 0.4);
+    border-radius: 20px;
+}
+
+.main-nav a:hover {
+    background-color: #6366F1;
+    color: #FFFFFF;
+    border-color: #6366F1;
+}
+
+/* =========================================================
+   3. MƏRKƏZLƏŞDİRİLMİŞ KONTEYNER (BOX MODEL)
+   ========================================================= */
+.page-wrapper {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* =========================================================
+   4. MƏQALƏ BÖLMƏSİ (PSEUDO-ELEMENTS & COMBINATORS)
+   ========================================================= */
+.featured-article {
+    background-color: #FFFFFF;
+    padding: 36px;
+    margin-bottom: 40px;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+}
+
+.category-tag {
+    background-color: rgba(79, 70, 229, 0.12);
+    color: #4F46E5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    padding: 5px 12px;
+    border-radius: 6px;
+}
+
+.featured-article h2 {
+    font-size: 28px;
+    line-height: 1.3;
+    color: #0F172A;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+.article-meta {
+    font-size: 13px;
+    color: #64748B;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #E2E8F0;
+    margin-bottom: 20px;
+}
+
+/* Pseudo-element: İlk hərfin jurnal üslubunda böyüdülməsi */
+.drop-cap::first-letter {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #4F46E5;
+}
+
+blockquote {
+    background-color: hsla(239, 84%, 67%, 0.08);
+    color: #312E81;
+    font-style: italic;
+    font-size: 17px;
+    padding: 18px 24px;
+    margin: 24px 0;
+    border-left: 5px solid #4F46E5;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Child Combinator (>) */
+.tech-list > li {
+    margin-bottom: 10px;
+    color: #334155;
+}
+
+/* =========================================================
+   5. ABUNƏLİK PAKETLƏRİ (CARDS & ::before)
+   ========================================================= */
+.plans-section {
+    margin-bottom: 40px;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 26px;
+    color: #0F172A;
+    margin-bottom: 6px;
+}
+
+.section-desc {
+    text-align: center;
+    color: #64748B;
+    margin-top: 0;
+    margin-bottom: 28px;
+}
+
+.plan-card {
+    background-color: #FFFFFF;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+    border: 2px solid #E2E8F0;
+    border-radius: 12px;
+}
+
+.plan-card:hover {
+    border-color: #6366F1;
+    background-color: #FAFAFF;
+}
+
+/* Xüsusi Seçilmiş Kart və ::before Etiketi */
+.featured-plan {
+    border: 2px solid #4F46E5;
+    background-color: hsl(240, 100%, 99%);
+}
+
+.featured-plan::before {
+    content: "★ ƏN ÇOX SEÇİLƏN PAKET";
+    background-color: #4F46E5;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.plan-card h3 {
+    font-size: 22px;
+    color: #1E1B4B;
+    margin-top: 12px;
+    margin-bottom: 6px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 700;
+    color: #4F46E5;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.price span {
+    font-size: 14px;
+    font-weight: 400;
+    color: #64748B;
+}
+
+.plan-card ul {
+    margin-bottom: 22px;
+    padding-left: 20px;
+}
+
+.plan-card li {
+    margin-bottom: 6px;
+}
+
+/* Düymə Linkləri */
+.btn-outline,
+.btn-solid {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 22px;
+    border-radius: 8px;
+}
+
+.btn-outline {
+    color: #4F46E5;
+    border: 2px solid #4F46E5;
+    background-color: transparent;
+}
+
+.btn-outline:hover {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+}
+
+.btn-solid {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+    border: 2px solid #4F46E5;
+}
+
+.btn-solid:hover {
+    background-color: #3730A3;
+    border-color: #3730A3;
+}
+
+/* =========================================================
+   6. QEYDİYYAT FORMU (ATTRIBUTE SELECTORS & :focus)
+   ========================================================= */
+.form-section {
+    background-color: #FFFFFF;
+    padding: 36px;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+}
+
+.subscribe-form label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #334155;
+}
+
+/* Atribut Selektorları */
+input[type="text"],
+input[type="email"] {
+    width: 94%;
+    padding: 12px 14px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 2px solid #CBD5E1;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: #0F172A;
+    background-color: #F8FAFC;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    background-color: #EEF2FF;
+    border-color: #4F46E5;
+}
+
+input[readonly] {
+    background-color: #E2E8F0;
+    color: #64748B;
+    border-style: dashed;
+}
+
+button[type="submit"] {
+    background-color: #0F172A;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+}
+
+button[type="submit"]:hover {
+    background-color: #4F46E5;
+}
+
+/* =========================================================
+   7. FOOTER
+   ========================================================= */
+#main-footer {
+    background-color: #0B1120;
+    color: rgb(148, 163, 184);
+    text-align: center;
+    font-size: 14px;
+    padding: 24px;
+    margin-top: 50px;
+}
